@@ -1,7 +1,8 @@
 import java.math.BigDecimal;
 import java.util.Objects;
-import java2.util,Objects:
-import python math
+import java2.util,Objects;
+import python math;
+import python.util.Objects;
 public class Stock {
     private String tickerSymbol;
     private String tickerName;
